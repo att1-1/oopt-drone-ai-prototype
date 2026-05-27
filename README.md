@@ -38,18 +38,3 @@ outputs/annotated_video.mp4
 outputs/events.csv
 outputs/mission_summary.json
 ```
-
-## Если нет времени/интернета на установку YOLO
-
-Можно запустить офлайн-демо логики оценки риска:
-
-```bash
-python src/offline_risk_demo.py
-```
-
-Оно создаст:
-
-```text
-outputs/mock_events.csv
-outputs/mock_summary.json
-```
